@@ -74,7 +74,7 @@
 	display: block;
 	font-size: 1em;
 	box-shadow: 0 0.5em 0.75em rgba($clr__black, 0.25),
-	0 0.1em 0.1em rgba($clr__black, 0.5);
+	  0 0.1em 0.1em rgba($clr__black, 0.5);
 	transform: scaleY(0);
 
 	.descendant {
