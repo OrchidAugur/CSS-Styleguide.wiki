@@ -1,8 +1,5 @@
 # Properties
 
-These rules may seem overly complex and overwrought, however they exist with the intent to
-enforce logical grouping and avoid overrides within rulesets.
-
 ## Rules
 
 - The `all` property should precede all others
@@ -12,15 +9,7 @@ enforce logical grouping and avoid overrides within rulesets.
     - Box Model
     - Typography
     - Other
-- Shorthand properties should be hoisted to precede whichever child property
-  exists first alphabetically (e.g. `align-content` should dictate the placement of `place-content`)
-- Properties should directly follow any shorthand they exist in
-- Properties that exist as part of a shorthand should follow the order dictated therein
-  (e.g. `animation-name, animation-duration, ...`)
-- Broader shorthand (shorthand which contains a wider range of properties) should come first
-  (e.g. `grid` before `grid-gap`)
-- Properties that have been/will be replaced by others (e.g. `page-break-after` with `break-after`)
-  or properties that are from an older spec should directly precede their replacement
+- Properties that have been/will be replaced by others (e.g. `page-break-after` with `break-after`) or properties that are from an older spec should directly precede their replacement
 - Browser prefixed properties should ideally be handled by a tool (such as Autoprefixer),
   however if written manually they should directly precede their unprefixed equivalent
 - Properties relating to axes should be grouped following the standard order X, Y, Z
@@ -65,59 +54,59 @@ z-index: auto;
 ### Layout
 
 ```scss
-place-content: normal;
 align-content: normal;
-justify-content: normal;
-place-items: normal legacy;
 align-items: normal;
-justify-items: legacy;
-place-self: auto;
 align-self: auto;
-justify-self: auto;
-page-break-before: auto;
-break-before: auto;
 page-break-after: auto;
 break-after: auto;
+page-break-before: auto;
+break-before: auto;
 page-break-inside: auto;
 break-inside: auto;
 clear: none;
-display: inline;
-flex: 0 1 auto;
-flex-grow: 0;
-flex-shrink: 1;
-flex-basis: auto;
-flex-flow: row nowrap;
-flex-direction: row;
-flex-wrap: nowrap;
-float: none;
-grid: none none none auto auto row 0 0 normal normal;
-grid-auto-rows: auto;
-grid-auto-columns: auto;
-grid-auto-flow: row;
-grid-gap: normal normal;
-gap: normal normal;
 grid-column-gap: 0;
 column-gap: normal;
-grid-row-gap: 0;
-row-gap: normal;
+display: inline;
+flex: 0 1 auto;
+flex-basis: auto;
+flex-direction: row;
+flex-flow: row nowrap;
+flex-grow: 0;
+flex-shrink: 1;
+flex-wrap: nowrap;
+float: none;
+grid-gap: normal normal;
+gap: normal normal;
+grid: none none none auto auto row 0 0 normal normal;
 grid-area: auto / auto / auto / auto;
-grid-column: auto / auto;
+grid-auto-columns: auto;
+grid-auto-flow: row;
+grid-auto-rows: auto;
 grid-column-start: auto;
 grid-column-end: auto;
-grid-row: auto / auto;
+grid-column: auto / auto;
 grid-row-start: auto;
 grid-row-end: auto;
+grid-row: auto / auto;
 grid-template: none / none / none;
+grid-template-areas: none;
 grid-template-columns: none;
 grid-template-rows: none;
-grid-template-areas: none;
+justify-content: normal;
+justify-items: legacy;
+justify-self: auto;
 object-fit: fill;
 object-position: 50% 50%;
 order: 0;
 overflow: visible;
 overflow-x: visible;
 overflow-y: visible;
+place-content: normal;
+place-items: normal legacy;
+place-self: auto;
 resize: none;
+grid-row-gap: 0;
+row-gap: normal;
 shape-image-threshold: 0;
 shape-margin: 0;
 shape-outside: none;
@@ -232,46 +221,46 @@ max-inline-size: 0;
 ```scss
 direction: ltr;
 font: normal normal normal medium/normal system-ui;
-font-style: normal;
-font-variant: normal;
-font-variant-caps: normal;
-font-variant-numeric: normal;
-font-variant-alternates: normal;
-font-variant-ligatures: normal;
-font-variant-east-asian: normal;
-font-weight: normal;
-font-stretch: normal;
-font-size: medium;
-line-height: normal;
 font-family: system-ui;
 font-feature-settings: normal;
 font-kerning: auto;
 font-language-override: normal;
 font-optical-sizing: auto;
+font-size: medium;
 font-size-adjust: none;
+font-stretch: normal;
+font-style: normal;
 font-synthesis: weight style;
+font-variant: normal;
+font-variant-alternates: normal;
+font-variant-caps: normal;
+font-variant-east-asian: normal;
+font-variant-ligatures: normal;
+font-variant-numeric: normal;
 font-variant-position: normal;
+font-weight: normal;
 hanging-punctuation: none;
 hyphens: manual;
 letter-spacing: normal;
 line-break: auto;
+line-height: normal;
 orphans: 2;
 overflow-wrap: normal;
 quotes: initial;
 tab-size: 8;
-text-align: start;
 text-align-last: auto;
+text-align: start;
 text-combine-upright: none;
 text-decoration: currentcolor none solid;
 text-decoration-color: currentcolor;
 text-decoration-line: none;
-text-decoration-style: solid;
-text-decoration-skip: objects;
 text-decoration-skip-ink: auto;
+text-decoration-skip: objects;
+text-decoration-style: solid;
 text-emphasis: currentcolor none;
 text-emphasis-color: currentcolor;
-text-emphasis-style: none;
 text-emphasis-position: over right;
+text-emphasis-style: none;
 text-indent: 0;
 text-justify: auto;
 text-orientation: mixed;
@@ -291,24 +280,24 @@ word-spacing: normal;
 
 ```scss
 animation: none 0s ease 0s 1 normal none running;
-animation-name: none;
-animation-duration: 0s;
-animation-timing-function: ease;
 animation-delay: 0s;
-animation-iteration-count: 1;
 animation-direction: normal;
+animation-duration: 0s;
 animation-fill-mode: none;
+animation-iteration-count: 1;
+animation-name: none;
 animation-play-state: running;
+animation-timing-function: ease;
 backface-visibility: visible;
 background: none 0% 0%/auto auto repeat padding-box border-box scroll transparent;
-background-image: none;
-background-position: 0% 0%;
-background-size: auto auto;
-background-repeat: repeat;
-background-origin: padding-box;
-background-clip: border-box;
 background-attachment: scroll;
+background-clip: border-box;
 background-color: transparent;
+background-image: none;
+background-origin: padding-box;
+background-position: 0% 0%;
+background-repeat: repeat;
+background-size: auto auto;
 box-decoration-break: slice;
 box-shadow: none;
 caption-side: top;
@@ -316,15 +305,15 @@ caret-color: auto;
 clip-path: none;
 color: inherit;
 color-adjust: economy;
-column-fill: balance;
-column-rule: medium none currentcolor;
-column-rule-width: medium;
-column-rule-style: none;
-column-rule-color: currentcolor;
-column-span: none;
-columns: auto auto;
-column-width: auto;
 column-count: auto;
+column-fill: balance;
+column-rule-color: currentcolor;
+column-rule-style: none;
+column-rule-width: medium;
+column-rule: medium none currentcolor;
+column-span: none;
+column-width: auto;
+columns: auto auto;
 content: normal;
 counter-increment: none;
 counter-reset: none;
@@ -335,18 +324,10 @@ image-orientation: 0deg;
 image-rendering: auto;
 isolation: auto;
 list-style: disc outside none;
-list-style-type: disc;
-list-style-position: outside;
 list-style-image: none;
+list-style-position: outside;
+list-style-type: disc;
 mask: none match-source no-repeat center border-box border-box auto add;
-mask-image: none;
-mask-mode: match-source;
-mask-repeat: no-repeat;
-mask-position: center;
-mask-clip: border-box;
-mask-origin: border-box;
-mask-size: auto;
-mask-composite: add;
 mask-border: alpha 0 stretch 0 none auto;
 mask-border-mode: alpha;
 mask-border-outset: 0;
@@ -354,13 +335,21 @@ mask-border-repeat: stretch;
 mask-border-slice: 0;
 mask-border-source: none;
 mask-border-width: auto;
+mask-clip: border-box;
+mask-composite: add;
+mask-image: none;
+mask-mode: match-source;
+mask-origin: border-box;
+mask-position: center;
+mask-repeat: no-repeat;
+mask-size: auto;
 mix-blend-mode: normal;
 opacity: 1;
 outline: currentcolor none medium;
 outline-color: currentcolor;
+outline-offset: 0;
 outline-style: none;
 outline-width: medium;
-outline-offset: 0;
 perspective: none;
 perspective-origin: 50% 50%;
 pointer-events: auto;
@@ -375,9 +364,9 @@ scroll-margin-left: 0;
 scroll-margin-block: 0;
 scroll-margin-block-start: 0;
 scroll-margin-block-end: 0;
-scroll-margin-inline: 0;
 scroll-margin-inline-start: 0;
 scroll-margin-inline-end: 0;
+scroll-margin-inline: 0;
 scroll-padding: auto;
 scroll-padding-top: auto;
 scroll-padding-right: auto;
@@ -400,10 +389,10 @@ transform-box: border-box;
 transform-origin: 50% 50% 0;
 transform-style: flat;
 transition: all 0s ease 0s;
-transition-property: all;
-transition-duration: 0s;
-transition-timing-function: ease;
 transition-delay: 0s;
+transition-duration: 0s;
+transition-property: all;
+transition-timing-function: ease;
 translate: none;
 visibility: visible;
 will-change: auto;
