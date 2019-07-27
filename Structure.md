@@ -38,7 +38,7 @@ After all, if the utility class weren't meant to take priority, it shouldn't be 
 
 ### Extends & Includes (Mixins)
 
-- Mixins should be grouped into partials inside `_partials/mixins/` according to function
+- Mixins should be grouped into partials inside `mixins/` according to function
   (e.g. _clearfix.scss might include `@clearfix_both`, `@clearfix_top` and `@clearfix_btm`)
 - Extends & Includes should precede all properties except `all` inside blocks
 - Extends should come first
@@ -59,11 +59,11 @@ clean and readable.
 
 ### Components
 
-Component styles should be broken up into separate partials inside `_partials/components/`.
+Component styles should be broken up into separate partials inside `components/`.
 
 ### Utilities
 
-- Utilities should be grouped into partials inside `_partials/utilities/` according to function
+- Utilities should be grouped into partials inside `utilities/` according to function
   (e.g. _margin.scss might include `.mrg_x__reg`, `.mrg_t__lrg`, etc.)
 
 ### Sin bin
@@ -74,8 +74,8 @@ and encourages us to return later to clean them up. Try not to let the sin bin g
 
 ## Directory structure
 
-- [_partials]
-  - [base]
+- css/
+  - base/
     - _demarcating.scss
     - _embedded.scss
     - _forms.scss
@@ -87,10 +87,10 @@ and encourages us to return later to clean them up. Try not to let the sin bin g
     - _tables.scss
     - _text_content.scss
     - _text_semantics.scss
-  - [components]
-  - [mixins]
-  - [utilities]
+  - components/
+  - mixins/
+  - utilities/
   - _layout.scss
   - _sin_bin.scss
   - _variables.scss
-- main.scss
+  - main.scss
