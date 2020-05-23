@@ -13,7 +13,7 @@
 
 ### Classes
 
-- Classes that exist only to describe context (such as state) should be prefixed with `_` (e.g. `._open`)
+- Classes that describe context (such as state) and have no styles independent of other selectors should be prefixed with `_` (e.g. `._open`)
 - Utility class names should be prefixed with an abbreviation (preferably 3 letters) of their type,
   followed by a `__` separator. Some common types include:
   - Margin (`mrg__`)
