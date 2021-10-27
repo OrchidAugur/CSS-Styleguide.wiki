@@ -12,6 +12,7 @@
 - Properties that have been/will be replaced by others (e.g. `page-break-after` with `break-after`) or properties that are from an older spec should directly precede their replacement
 - Browser prefixed properties should ideally be handled by a tool (such as Autoprefixer),
   however if written manually they should directly precede their unprefixed equivalent
+- Shorthand properties should directly precede their more specific components
 - Properties relating to axes should be grouped following the standard order X, Y, Z
   (e.g. `width, height`)
 - Properties relating to different points along the same axis should be grouped
@@ -37,10 +38,6 @@
 
 ```scss
 position: static;
-top: auto;
-right: auto;
-bottom: auto;
-left: auto;
 inset: auto;
 inset-block: auto;
 inset-block-start: auto;
@@ -48,6 +45,10 @@ inset-block-end: auto;
 inset-inline: auto;
 inset-inline-start: auto;
 inset-inline-end: auto;
+top: auto;
+right: auto;
+bottom: auto;
+left: auto;
 z-index: auto;
 ```
 
