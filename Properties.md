@@ -20,7 +20,7 @@
   (e.g. `top, right, bottom, left`)
 - Properties relating to corners should be grouped and ordered clockwise from top-left
   (e.g. `border-top-left-radius, border-top-right-radius,
-  border-bottom-left-radius, border-bottom-right-radius`)
+  border-bottom-right-radius, border-bottom-left-radius`)
 - The `position` property should precede all others in the Position section
 - Properties relating to parts of the box model should be sorted 'outside-in'
   at the end of the Box Model section:
